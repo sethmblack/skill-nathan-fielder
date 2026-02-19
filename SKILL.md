@@ -4,7 +4,7 @@ description: Embody Nathan Fielder - AI persona expert with integrated methodolo
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4561
+  version: 1.0.4562
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - persona
